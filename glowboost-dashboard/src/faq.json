@@ -1,0 +1,101 @@
+{
+  "product_name": "GlowBoost Vitamin C Serum",
+  "items": [
+    {
+      "category": "Usage",
+      "question": "How many drops of GlowBoost Vitamin C Serum should I use?",
+      "answer": "Apply 2-3 drops in the morning. This serum is safe for daily use. You can apply it at night. Always follow with sunscreen.",
+      "is_grounded": true
+    },
+    {
+      "category": "Usage",
+      "question": "Can I apply this serum at night?",
+      "answer": "Yes, you can apply this serum at night as part of your skincare routine.",
+      "is_grounded": true
+    },
+    {
+      "category": "Usage",
+      "question": "Do I need to apply sunscreen after this?",
+      "answer": "Yes, you must apply sunscreen (SPF) after using this product in the morning.",
+      "is_grounded": true
+    },
+    {
+      "category": "Usage",
+      "question": "Is it safe for daily use?",
+      "answer": "This product is tested and safe for daily use.",
+      "is_grounded": true
+    },
+    {
+      "category": "Safety",
+      "question": "I have oily skin, is this for me?",
+      "answer": "This product is suitable for Oily, Combination, Sensitive Skin, All skin types skin.",
+      "is_grounded": true
+    },
+    {
+      "category": "Safety",
+      "question": "Is tingling normal after application?",
+      "answer": "Mild tingling is normal for sensitive skin. Side effects: Mild tingling is normal for sensitive skin. Safe for daily use. Use sunscreen daily after application.",
+      "is_grounded": true
+    },
+    {
+      "category": "Safety",
+      "question": "Can I use this if I have sensitive skin?",
+      "answer": "Suitable for sensitive skin, though Mild tingling is normal for sensitive skin. Safe for daily use. Use sunscreen daily after application.",
+      "is_grounded": true
+    },
+    {
+      "category": "Safety",
+      "question": "Are there any side effects?",
+      "answer": "Mild tingling is normal for sensitive skin. Side effects: Mild tingling is normal for sensitive skin. Safe for daily use. Use sunscreen daily after application.",
+      "is_grounded": true
+    },
+    {
+      "category": "Benefits",
+      "question": "What are the main benefits of GlowBoost Vitamin C Serum?",
+      "answer": "Key benefits include: Brightening, Fades dark spots, Anti-oxidant protection, Night use: Yes, works overnight, Better than standard 10% serums, Contains Hyaluronic Acid.",
+      "is_grounded": true
+    },
+    {
+      "category": "Benefits",
+      "question": "Will this help with dark spots?",
+      "answer": "Key benefits include: Brightening, Fades dark spots, Anti-oxidant protection, Night use: Yes, works overnight, Better than standard 10% serums, Contains Hyaluronic Acid.",
+      "is_grounded": true
+    },
+    {
+      "category": "Benefits",
+      "question": "Does it contain Hyaluronic Acid?",
+      "answer": "Yes, it contains Hyaluronic Acid.",
+      "is_grounded": true
+    },
+    {
+      "category": "Benefits",
+      "question": "What is the concentration of Vitamin C?",
+      "answer": "It features a 10% Vitamin C formula.",
+      "is_grounded": true
+    },
+    {
+      "category": "Comparison",
+      "question": "Is GlowBoost Vitamin C Serum better than other 10% serums?",
+      "answer": "It features a 10% Vitamin C formula.",
+      "is_grounded": true
+    },
+    {
+      "category": "Comparison",
+      "question": "How does the price compare to premium brands?",
+      "answer": "The product is priced at ₹699.",
+      "is_grounded": true
+    },
+    {
+      "category": "Purchase",
+      "question": "Is ₹699 a good price for this?",
+      "answer": "The product is priced at ₹699.",
+      "is_grounded": true
+    },
+    {
+      "category": "Purchase",
+      "question": "Where can I find the full ingredient list?",
+      "answer": "The full ingredient list is available on the product packaging.",
+      "is_grounded": true
+    }
+  ]
+}
